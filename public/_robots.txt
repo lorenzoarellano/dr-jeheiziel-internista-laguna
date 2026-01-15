@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://internistalaguna.com/sitemap.xml
+
+# LLMS.txt para asistentes de IA
+# https://internistalaguna.com/llms.txt
+
+# Dr. Jeheiziel Palacios Quiñonez
+# Médico Internista en Torreón y Gómez Palacio
+# Región Laguna, Durango y Coahuila
+
+# Crawlers de IA permitidos
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Anthropic-AI
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
