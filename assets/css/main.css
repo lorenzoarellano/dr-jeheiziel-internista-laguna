@@ -35,6 +35,18 @@
     -webkit-mask-image: linear-gradient(to bottom, black 0%, black 75%, transparent 100%);
     mask-image: linear-gradient(to bottom, black 0%, black 75%, transparent 100%);
   }
+
+  /* Mask fade bottom + left - combines bottom fade with left fade (50% to 90%) */
+  .mask-fade-bottom-left {
+    -webkit-mask-image: 
+      linear-gradient(to bottom, black 0%, black 95%, transparent 100%),
+      linear-gradient(to right, transparent 0%, transparent 50%, black 90%, black 100%);
+    mask-image: 
+      linear-gradient(to bottom, black 0%, black 95%, transparent 100%),
+      linear-gradient(to right, transparent 0%, transparent 3%, black 12%, black 100%);
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+  }
 }
 
 /* ===== LIQUID GLASS EFFECT - Apple Style 2026 ===== */
@@ -229,18 +241,35 @@
     animation-delay: -2s;
   }
 
-  /* Navbar glass effect */
+  /* Navbar glass effect - matches contact-card-dark style */
   .navbar-glass {
     @apply fixed top-0 left-0 right-0 z-50;
     background: linear-gradient(
-      180deg,
-      rgba(255, 255, 255, 0.85) 0%,
-      rgba(255, 255, 255, 0.75) 100%
+      135deg,
+      rgba(71, 99, 120, 0.92) 0%,
+      rgba(58, 82, 99, 0.88) 50%,
+      rgba(71, 99, 120, 0.85) 100%
     );
     backdrop-filter: blur(20px) saturate(180%);
     -webkit-backdrop-filter: blur(20px) saturate(180%);
-    border-bottom: 1px solid rgba(71, 99, 120, 0.1);
-    box-shadow: 0 4px 30px rgba(71, 99, 120, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 
+      0 8px 32px 0 rgba(0, 0, 0, 0.12),
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.1);
+  }
+
+  /* Navbar dark style (matches Hero) */
+  .navbar-dark {
+    @apply fixed top-0 left-0 right-0 z-50;
+    background: linear-gradient(
+      180deg,
+      rgba(71, 99, 120, 0.95) 0%,
+      rgba(58, 82, 99, 0.9) 100%
+    );
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
   }
 
   /* WhatsApp floating button */
@@ -376,6 +405,94 @@
   .service-card:hover .icon-wrapper {
     background: linear-gradient(135deg, rgba(167, 198, 92, 0.4), rgba(77, 196, 202, 0.4));
     transform: scale(1.1) rotate(5deg);
+  }
+
+  /* Service card for dark backgrounds */
+  .service-card-dark {
+    @apply text-center rounded-3xl p-6 lg:p-8;
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.15) 0%,
+      rgba(255, 255, 255, 0.08) 50%,
+      rgba(255, 255, 255, 0.05) 100%
+    );
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 
+      0 8px 32px 0 rgba(0, 0, 0, 0.15),
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.25);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .service-card-dark:hover {
+    transform: translateY(-8px) scale(1.02);
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.2) 0%,
+      rgba(255, 255, 255, 0.12) 50%,
+      rgba(255, 255, 255, 0.08) 100%
+    );
+    box-shadow: 
+      0 20px 60px 0 rgba(0, 0, 0, 0.25),
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.35);
+  }
+
+  .service-card-dark .icon-wrapper-dark {
+    @apply w-20 h-20 mx-auto mb-6 rounded-2xl flex items-center justify-center;
+    background: linear-gradient(135deg, rgba(167, 198, 92, 0.3), rgba(77, 196, 202, 0.3));
+    transition: all 0.4s ease;
+  }
+
+  .service-card-dark:hover .icon-wrapper-dark {
+    background: linear-gradient(135deg, rgba(167, 198, 92, 0.5), rgba(77, 196, 202, 0.5));
+    transform: scale(1.1) rotate(5deg);
+  }
+
+  /* Contact card for dark backgrounds */
+  .contact-card-dark {
+    @apply rounded-3xl p-6 lg:p-8;
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.12) 0%,
+      rgba(255, 255, 255, 0.06) 50%,
+      rgba(255, 255, 255, 0.03) 100%
+    );
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 
+      0 8px 32px 0 rgba(0, 0, 0, 0.12),
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.2);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .contact-card-dark:hover {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.18) 0%,
+      rgba(255, 255, 255, 0.1) 50%,
+      rgba(255, 255, 255, 0.06) 100%
+    );
+    box-shadow: 
+      0 16px 48px 0 rgba(0, 0, 0, 0.2),
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.3);
+  }
+
+  /* Map container for dark backgrounds */
+  .map-glass-container-dark {
+    @apply rounded-3xl overflow-hidden;
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(255, 255, 255, 0.05) 100%
+    );
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 
+      0 25px 50px -12px rgba(0, 0, 0, 0.25),
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.2);
   }
 
   /* Modal glass */

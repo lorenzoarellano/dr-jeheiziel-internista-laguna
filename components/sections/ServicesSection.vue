@@ -1,27 +1,30 @@
 <template>
   <section id="servicios" class="py-20 lg:py-32 relative overflow-hidden">
-    <!-- Background -->
-    <div class="absolute inset-0 bg-gradient-to-br from-primary-50/50 via-white to-accent-50/30 pointer-events-none"></div>
+    <!-- Background Gradient with Primary Color (same as Hero) -->
+    <div class="absolute inset-0 bg-gradient-to-br from-primary via-primary-600 to-primary-700"></div>
+    
+    <!-- Overlay for depth -->
+    <div class="absolute inset-0 bg-gradient-to-t from-white/5 via-transparent to-white/10"></div>
     
     <!-- Liquid Blobs -->
     <div class="absolute inset-0 pointer-events-none">
-      <div ref="blobServices1" class="liquid-blob liquid-blob-secondary w-[400px] h-[400px] top-32 -left-48 opacity-30"></div>
-      <div ref="blobServices2" class="liquid-blob liquid-blob-primary w-[300px] h-[300px] bottom-20 right-0 opacity-20"></div>
-      <div ref="blobServices3" class="liquid-blob liquid-blob-accent w-[250px] h-[250px] top-1/2 left-1/3 opacity-15"></div>
+      <div ref="blobServices1" class="liquid-blob w-[450px] h-[450px] bg-secondary/20 top-32 -left-48"></div>
+      <div ref="blobServices2" class="liquid-blob w-[350px] h-[350px] bg-accent/15 bottom-20 right-0"></div>
+      <div ref="blobServices3" class="liquid-blob w-[300px] h-[300px] bg-white/10 top-1/2 left-1/3"></div>
     </div>
     
     <div class="container mx-auto px-4 lg:px-8 relative z-10">
       <!-- Section Header -->
       <div class="text-center mb-16 animate-on-scroll">
-        <span class="inline-block px-4 py-2 rounded-full bg-secondary/10 text-secondary font-medium text-sm mb-4">
+        <span class="inline-block px-4 py-2 rounded-full bg-white/15 text-secondary backdrop-blur-sm border border-white/20 font-medium text-sm mb-4">
           Servicios Médicos Especializados
         </span>
-        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-4">
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
           <strong>Servicios de Medicina Interna</strong>
         </h2>
-        <p class="text-lg text-other/70 max-w-3xl mx-auto mb-6">
-          Ofrezco <strong>atención médica integral</strong> para el <strong>diagnóstico, tratamiento y seguimiento</strong> 
-          de diversas condiciones de salud en <strong>Torreón</strong> y <strong>Gómez Palacio</strong>.
+        <p class="text-lg text-white/80 max-w-3xl mx-auto mb-6">
+          Ofrezco <strong class="text-white">atención médica integral</strong> para el <strong class="text-white">diagnóstico, tratamiento y seguimiento</strong> 
+          de diversas condiciones de salud en <strong class="text-white">Torreón</strong> y <strong class="text-white">Gómez Palacio</strong>.
         </p>
         <div class="section-divider"></div>
       </div>
@@ -31,29 +34,29 @@
         <article
           v-for="service in services"
           :key="service.id"
-          class="service-card stagger-item"
+          class="service-card-dark stagger-item"
         >
-          <div class="icon-wrapper">
-            <component :is="service.icon" class="w-10 h-10 text-primary" />
+          <div class="icon-wrapper-dark">
+            <component :is="service.icon" class="w-10 h-10 text-secondary" />
           </div>
-          <h3 class="text-xl font-bold text-primary mb-3">
+          <h3 class="text-xl font-bold text-white mb-3">
             <strong>{{ service.title }}</strong>
           </h3>
-          <p class="text-other/70 text-sm leading-relaxed" v-html="service.description"></p>
+          <p class="text-white/70 text-sm leading-relaxed" v-html="service.description"></p>
         </article>
       </div>
 
       <!-- Additional Info -->
       <div class="mt-16 text-center animate-on-scroll">
-        <div class="glass-card max-w-4xl mx-auto">
+        <div class="bg-white/10 backdrop-blur-xl rounded-3xl p-6 lg:p-8 border border-white/20 max-w-4xl mx-auto">
           <div class="flex flex-col md:flex-row items-center justify-between gap-6">
             <div class="text-left">
-              <h3 class="text-xl font-bold text-primary mb-2">
+              <h3 class="text-xl font-bold text-white mb-2">
                 ¿Necesita una consulta especializada?
               </h3>
-              <p class="text-other/70">
-                <strong>Agende su cita</strong> con el <strong>Dr. Jeheiziel Palacios</strong> y reciba 
-                <strong>atención médica de calidad</strong> en la <strong>Región Laguna</strong>.
+              <p class="text-white/80">
+                <strong class="text-white">Agende su cita</strong> con el <strong class="text-white">Dr. Jeheiziel Palacios</strong> y reciba 
+                <strong class="text-white">atención médica de calidad</strong> en la <strong class="text-white">Región Laguna</strong>.
               </p>
             </div>
             <div class="flex gap-4 flex-shrink-0">
@@ -61,7 +64,7 @@
                 href="https://wa.me/526181840889?text=Hola%20Dr.%20Jeheiziel,%20me%20gustaría%20agendar%20una%20consulta"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="glass-button text-sm whitespace-nowrap"
+                class="bg-secondary hover:bg-secondary/90 text-white px-8 py-4 rounded-2xl font-semibold shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-sm whitespace-nowrap"
               >
                 Agendar Cita
               </a>

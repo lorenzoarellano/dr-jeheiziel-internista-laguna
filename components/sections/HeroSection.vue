@@ -3,31 +3,38 @@
     id="inicio"
     class="relative min-h-screen flex items-center pt-24 lg:pt-32 pb-16 overflow-hidden"
   >
+    <!-- Background Gradient with Primary Color -->
+    <div class="absolute inset-0 bg-gradient-to-br from-primary via-primary-600 to-primary-700"></div>
+    
+    <!-- Overlay for depth -->
+    <div class="absolute inset-0 bg-gradient-to-t from-white/10 via-transparent to-white/5"></div>
+    
     <!-- Background Elements -->
     <div class="absolute inset-0 pointer-events-none">
-      <div class="liquid-blob liquid-blob-secondary w-[500px] h-[500px] top-20 -right-64 opacity-40"></div>
-      <div class="liquid-blob liquid-blob-accent w-[400px] h-[400px] bottom-20 -left-48 opacity-30 animate-delay-500"></div>
+      <div class="liquid-blob w-[500px] h-[500px] bg-secondary/20 top-20 -right-64"></div>
+      <div class="liquid-blob w-[400px] h-[400px] bg-accent/15 bottom-20 -left-48 animate-delay-500"></div>
+      <div class="liquid-blob w-[300px] h-[300px] bg-white/10 top-1/2 left-1/3"></div>
     </div>
 
     <div class="container mx-auto px-4 lg:px-8 relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
         <!-- Content -->
         <div ref="contentRef" class="text-center lg:text-left">
-          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary/10 text-secondary font-medium text-sm mb-6 animate-fade-in">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 text-white/90 backdrop-blur-sm font-medium text-sm mb-6 animate-fade-in">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
               <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
             </svg>
             <span>Médico Internista Certificado</span>
           </div>
 
-          <h1 ref="titleRef" class="text-4xl md:text-5xl lg:text-6xl font-bold text-primary mb-6 leading-tight text-balance">
+          <h1 ref="titleRef" class="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight text-balance">
             <strong>Dr. Jeheiziel Palacios Quiñonez</strong>
-            <span class="block text-2xl md:text-3xl lg:text-4xl font-semibold text-white mt-3">
+            <span class="block text-2xl md:text-3xl lg:text-4xl font-semibold text-secondary mt-3">
               Medicina Interna
             </span>
           </h1>
 
-          <p ref="subtitleRef" class="text-lg md:text-xl text-other/70 mb-8 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+          <p ref="subtitleRef" class="text-lg md:text-xl text-white/85 mb-8 max-w-xl mx-auto lg:mx-0 leading-relaxed">
             <strong>Médico Internista en Torreón y Gómez Palacio</strong>. 
             Le ofrezco <strong>atención médica integral y personalizada</strong>, 
             enfocada en el <strong>control y manejo de enfermedades crónicas</strong>. 
@@ -37,7 +44,7 @@
 
           <!-- Agendar cita -->
           <div ref="buttonsRef" class="space-y-3">
-            <p class="text-sm font-semibold text-other/70 text-center lg:text-left">Agendar cita:</p>
+            <p class="text-sm font-semibold text-white/80 text-center lg:text-left">Agendar cita:</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <a
                 href="https://wa.me/526181840889?text=Hola%20Dr.%20Jeheiziel,%20me%20gustaría%20agendar%20una%20cita"
@@ -66,20 +73,20 @@
           </div>
 
           <!-- Trust Badges -->
-          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-6 mt-10 pt-8 border-t border-primary/10">
-            <div class="flex items-center gap-2 text-sm text-other/60">
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-6 mt-10 pt-8 border-t border-white/20">
+            <div class="flex items-center gap-2 text-sm text-white/90">
               <svg class="w-5 h-5 text-secondary" fill="currentColor" viewBox="0 0 20 20">
                 <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
               </svg>
               <span><strong>Certificado CMIM</strong></span>
             </div>
-            <div class="flex items-center gap-2 text-sm text-other/60">
+            <div class="flex items-center gap-2 text-sm text-white/90">
               <svg class="w-5 h-5 text-secondary" fill="currentColor" viewBox="0 0 20 20">
                 <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
               </svg>
               <span><strong>Amplia Experiencia</strong></span>
             </div>
-            <div class="flex items-center gap-2 text-sm text-other/60">
+            <div class="flex items-center gap-2 text-sm text-white/90">
               <svg class="w-5 h-5 text-secondary" fill="currentColor" viewBox="0 0 20 20">
                 <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
               </svg>
@@ -95,21 +102,21 @@
             alt="Dr. Jeheiziel Palacios Quiñonez - Médico Internista especializado en la Región Laguna, Torreón y Gómez Palacio"
             width="600"
             height="700"
-            class="w-full h-auto object-contain mask-fade-bottom"
+            class="w-full h-auto object-contain mask-fade-bottom-left"
             loading="eager"
           />
           
           <!-- Floating Badge -->
-          <div class="absolute -bottom-4 -left-4 lg:-left-8 glass-card py-4 px-6 animate-float">
+          <div class="absolute -bottom-4 -left-4 lg:-left-8 bg-white/95 backdrop-blur-xl rounded-2xl py-4 px-6 shadow-xl animate-float border border-white/50">
             <div class="flex items-center gap-3">
-              <div class="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center">
-                <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <div class="w-12 h-12 rounded-full bg-primary/15 flex items-center justify-center">
+                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
                 </svg>
               </div>
               <div>
-                <p class="text-sm font-bold text-dark">Atención Integral</p>
-                <p class="text-xs text-dark/70">Torreón y Gómez Palacio</p>
+                <p class="text-sm font-bold text-primary">Atención Integral</p>
+                <p class="text-xs text-primary/70">Torreón y Gómez Palacio</p>
               </div>
             </div>
           </div>
@@ -120,7 +127,7 @@
     <!-- Scroll Indicator -->
     <div class="scroll-indicator hidden lg:block">
       <button
-        class="flex flex-col items-center gap-2 text-primary/50 hover:text-primary transition-colors"
+        class="flex flex-col items-center gap-2 text-white/60 hover:text-white transition-colors"
         aria-label="Desplazarse hacia abajo"
         @click="scrollToAbout"
       >
