@@ -10,15 +10,15 @@
     
     <!-- Services Section -->
     <ServicesSection />
-    
+        
+
     <!-- Testimonials Section -->
     <TestimonialsSection />
-    
+        <!-- CTA Section -->
+    <CtaSection />
     <!-- FAQ Section -->
     <FaqSection />
-    
-    <!-- CTA Section -->
-    <CtaSection />
+
     
     <!-- Contact Section -->
     <ContactSection />

@@ -25,7 +25,7 @@
             v-for="item in navItems"
             :key="item.id"
             :href="`#${item.id}`"
-            class="relative text-primary font-medium hover:text-secondary transition-colors duration-300 group"
+            class="relative text-white/90 font-medium hover:text-secondary transition-colors duration-300 group"
             @click.prevent="scrollToSection(item.id)"
           >
             {{ item.label }}
@@ -44,12 +44,12 @@
 
         <!-- Mobile Menu Button -->
         <button
-          class="lg:hidden p-2 rounded-xl glass"
+          class="lg:hidden p-2 rounded-xl bg-white/10 border border-white/15"
           aria-label="Abrir menú de navegación"
           @click="toggleMobileMenu"
         >
           <svg
-            class="w-6 h-6 text-primary transition-transform duration-300"
+            class="w-6 h-6 text-white transition-transform duration-300"
             :class="{ 'rotate-90': isMobileMenuOpen }"
             fill="none"
             stroke="currentColor"
@@ -88,7 +88,7 @@
               v-for="item in navItems"
               :key="item.id"
               :href="`#${item.id}`"
-              class="text-primary font-medium py-2 px-4 rounded-xl hover:bg-primary/5 transition-colors duration-300"
+              class="text-white/90 font-medium py-2 px-4 rounded-xl hover:bg-white/10 transition-colors duration-300"
               @click.prevent="scrollToSectionMobile(item.id)"
             >
               {{ item.label }}

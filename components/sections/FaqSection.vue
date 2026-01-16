@@ -1,12 +1,20 @@
 <template>
   <section id="faq" class="py-20 lg:py-32 relative overflow-hidden">
-    <!-- Background -->
-    <div class="absolute inset-0 bg-gradient-to-br from-accent-50/30 via-white to-primary-50/20 pointer-events-none"></div>
+    <!-- Background Gradient (same as Testimonials) -->
+    <div class="absolute inset-0 pointer-events-none">
+      <!-- Main gradient background -->
+      <div class="absolute inset-0 bg-gradient-to-br from-white via-accent/10 to-secondary/15"></div>
+      <!-- Overlay gradient for depth -->
+      <div class="absolute inset-0 bg-gradient-to-tl from-secondary/10 via-transparent to-accent/5"></div>
+      <!-- Soft radial glow -->
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-radial-gradient opacity-60"></div>
+    </div>
     
     <!-- Liquid Blobs -->
     <div class="absolute inset-0 pointer-events-none">
-      <div ref="blobFaq1" class="liquid-blob liquid-blob-accent w-[380px] h-[380px] top-20 -right-40 opacity-25"></div>
-      <div ref="blobFaq2" class="liquid-blob liquid-blob-secondary w-[300px] h-[300px] bottom-32 left-10 opacity-20"></div>
+      <div ref="blobFaq1" class="liquid-blob liquid-blob-accent w-[450px] h-[450px] top-20 -right-40 opacity-30"></div>
+      <div ref="blobFaq2" class="liquid-blob liquid-blob-secondary w-[350px] h-[350px] bottom-32 left-10 opacity-25"></div>
+      <div ref="blobFaq3" class="liquid-blob liquid-blob-primary w-[280px] h-[280px] top-1/2 -left-20 opacity-20"></div>
     </div>
     
     <div class="container mx-auto px-4 lg:px-8 relative z-10">
@@ -98,8 +106,9 @@ import { useBlobAnimations } from '~/composables/useBlobAnimations'
 
 const blobFaq1 = ref<HTMLElement | null>(null)
 const blobFaq2 = ref<HTMLElement | null>(null)
+const blobFaq3 = ref<HTMLElement | null>(null)
 
-useBlobAnimations([blobFaq1, blobFaq2])
+useBlobAnimations([blobFaq1, blobFaq2, blobFaq3])
 
 const openFaq = ref<number | null>(0)
 
