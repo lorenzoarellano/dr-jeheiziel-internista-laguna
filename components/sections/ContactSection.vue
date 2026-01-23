@@ -143,7 +143,7 @@
             </h3>
             <div class="flex gap-4">
               <a
-                href="https://facebook.com"
+                href="https://www.facebook.com/profile.php?id=61586920204251"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="w-12 h-12 rounded-xl bg-blue-500/20 flex items-center justify-center text-blue-400 hover:bg-blue-500 hover:text-white transition-all duration-300"
@@ -239,7 +239,7 @@
             </div>
 
             <a
-              href="https://g.page/r/YOUR_GOOGLE_BUSINESS_ID/review"
+              href="https://share.google/if0CuBNPhBp23brYU"
               target="_blank"
               rel="noopener noreferrer"
               class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl font-semibold text-primary bg-white hover:bg-white/90 transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1"
